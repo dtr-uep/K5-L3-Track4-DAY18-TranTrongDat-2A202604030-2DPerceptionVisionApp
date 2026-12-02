@@ -24,7 +24,7 @@ Mỗi lượt sinh tám khung hình và chỉ thuộc một tập. Chia theo lư
 
 Nhãn được tạo từ phần hình học nhìn thấy của từng đối tượng, đối tượng có dưới tám điểm ảnh nhìn thấy không được đưa vào nhãn chuẩn. Mỗi PNG có một JSON ghi lớp, hộp `[trái, trên, phải, dưới]`, mã đối tượng và vị trí trong mô phỏng. Biên phải và dưới không bao gồm điểm ảnh tại biên. Ba lớp trong mã nguồn là `car` - xe, `person` - người, `traffic_light` - đèn giao thông. Hộp không được vẽ vào ảnh huấn luyện.
 
-Bài nộp có đủ 448 ảnh, 448 JSON nhãn, [danh sách chia tập](data/generated/manifest.json) và [mô tả dữ liệu](docs/data-card.json). Hình học, ảnh và nhãn mô phỏng là phần dự án tự xây dựng. Ảnh thật tải lên nằm trong `data/uploads/`, được loại khỏi Git và không tự bổ sung vào huấn luyện. Người dùng phải có quyền sử dụng ảnh trước khi chia sẻ.
+Bài nộp có đủ 448 ảnh, 448 JSON nhãn, [danh sách chia tập](data/generated/manifest.json) và [mô tả dữ liệu](docs/data-card.json). Hình học, ảnh và nhãn mô phỏng là phần dự án tự xây dựng. Image Lab sử dụng [ảnh thật](docs/demo/image-lab/original.jpg), kèm kết quả đầu ra trong `docs/demo/image-lab/`.
 
 ## 3. Mô hình và huấn luyện (Model)
 
@@ -199,17 +199,3 @@ Push-Location experiments/tai_lap_ban_cong_bo
 & $LabPython -m src.retrain activate
 Pop-Location
 ```
-
-Đây là tái lập bản đã công bố, không tạo ra phép đo test mới độc lập. Nếu điều chỉnh mô hình, cần một thí nghiệm khác và tập test mới chưa xem. Lệnh sinh dữ liệu là `python -m src.pipeline generate --episodes 40 --frames 8`, dùng trong thí nghiệm riêng. Dùng bộ ảnh gốc đã nộp để tránh thay đổi điểm ảnh nền do chỉnh sửa kết xuất sau này. Các lệnh huấn luyện/đo chặn ghi đè kết quả cuối đã tồn tại.
-
-### Kiểm tra bài nộp
-
-```powershell
-.venv/Scripts/python.exe -m pytest -q -o cache_dir=.cache/pytest
-node --check web/app.js
-.venv/Scripts/python.exe -X utf8 verify.py
-```
-
-`verify.py` kiểm tra định dạng báo cáo/tệp nộp, không thay thế đánh giá chất lượng mô hình. Ảnh thật trong `data/uploads/`, bộ nhớ đệm, môi trường Python và thí nghiệm tạm bị loại khỏi Git. Kết quả test, log huấn luyện, ảnh lỗi và video được lưu tại các đường dẫn đã dẫn trong báo cáo.
-
-Nguồn tham khảo: [trọng số Mask2Former](https://huggingface.co/facebook/mask2former-swin-tiny-cityscapes-panoptic), [mã nguồn Mask2Former](https://github.com/facebookresearch/Mask2Former), [Cityscapes và điều khoản dữ liệu](https://www.cityscapes-dataset.com/), [tài liệu MuJoCo](https://mujoco.readthedocs.io/en/stable/python.html), [tài liệu PPO](https://stable-baselines3.readthedocs.io/en/master/modules/ppo.html). Trợ lý AI hỗ trợ lập trình, sinh nhãn từ mô phỏng và soạn báo cáo. Người nộp cần hiểu và giải thích được các phần của bài làm.
