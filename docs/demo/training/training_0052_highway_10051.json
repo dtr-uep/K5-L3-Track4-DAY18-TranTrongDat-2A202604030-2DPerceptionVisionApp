@@ -1,0 +1,93 @@
+{
+  "stage": "training",
+  "scenario": "highway",
+  "seed": 10051,
+  "policy": "training",
+  "observation": "trained silhouette classifier + camera geometry + ego state + supplied signal schedule",
+  "steps": 4,
+  "reward": 0.3809731239505034,
+  "progress_m": 5.176964079383273,
+  "collision": false,
+  "lane_departures": 1,
+  "red_light_violations": 0,
+  "mean_speed_mps": 9.263028077036143,
+  "min_clearance_m": 19.318612250196974,
+  "mean_action_change": 0.7930283967590139,
+  "inference_ms_p95": 9.754460001568077,
+  "wall_seconds": 0.5306949000005261,
+  "outcome": "lane_departure",
+  "video": "docs/demo/training/training_0052_highway_10051.mp4",
+  "frames": 2,
+  "timeline": [
+    {
+      "step": 2,
+      "time_s": 0.3,
+      "speed_mps": 9.292724522948266,
+      "ego_x": 2.7488225526767276,
+      "ego_y": -2.0815579058154854,
+      "heading": -0.17278871942338525,
+      "acceleration_action": 0.2607446312904358,
+      "steering_action": -0.5978336334228516,
+      "reward": 0.2385037276637978,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 0.9999998807907104,
+          "bbox_xyxy": [
+            100,
+            81,
+            115,
+            90
+          ]
+        },
+        {
+          "class": "car",
+          "confidence": 0.9999936819076538,
+          "bbox_xyxy": [
+            121,
+            82,
+            134,
+            91
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9883775115013123,
+          "bbox_xyxy": [
+            81,
+            79,
+            86,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "time_s": 0.6,
+      "speed_mps": 9.132259759306908,
+      "ego_x": 5.176964079383273,
+      "ego_y": -3.4077463521266864,
+      "heading": -0.6245568779354541,
+      "acceleration_action": -0.35497647523880005,
+      "steering_action": -1.0,
+      "reward": -0.3431965513914572,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            10,
+            82,
+            30,
+            92
+          ]
+        }
+      ]
+    }
+  ]
+}

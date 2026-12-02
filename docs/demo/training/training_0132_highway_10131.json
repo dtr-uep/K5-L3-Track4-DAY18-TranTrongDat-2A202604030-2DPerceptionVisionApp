@@ -1,0 +1,93 @@
+{
+  "stage": "training",
+  "scenario": "highway",
+  "seed": 10131,
+  "policy": "training",
+  "observation": "trained silhouette classifier + camera geometry + ego state + supplied signal schedule",
+  "steps": 3,
+  "reward": 0.3542285911469458,
+  "progress_m": 4.793436063429059,
+  "collision": false,
+  "lane_departures": 1,
+  "red_light_violations": 0,
+  "mean_speed_mps": 10.882365942001343,
+  "min_clearance_m": 12.432811414401009,
+  "mean_action_change": 0.7610896226425962,
+  "inference_ms_p95": 4.504390001602587,
+  "wall_seconds": 0.22778489999836893,
+  "outcome": "lane_departure",
+  "video": "docs/demo/training/training_0132_highway_10131.mp4",
+  "frames": 2,
+  "timeline": [
+    {
+      "step": 2,
+      "time_s": 0.3,
+      "speed_mps": 10.873548913002013,
+      "ego_x": 3.128041891681195,
+      "ego_y": -2.4668063660364763,
+      "heading": -0.19883938316036132,
+      "acceleration_action": 0.9412198066711426,
+      "steering_action": 0.08393792062997818,
+      "reward": 0.2825498906992062,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            104,
+            81,
+            129,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9875230193138123,
+          "bbox_xyxy": [
+            79,
+            78,
+            85,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "time_s": 0.44999999999999996,
+      "speed_mps": 11.323548913002012,
+      "ego_x": 4.793436063429059,
+      "ego_y": -2.8006841166789833,
+      "heading": -0.19785678268860962,
+      "acceleration_action": 1.0,
+      "steering_action": 0.0034709954634308815,
+      "reward": -0.19486354290203123,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            100,
+            81,
+            126,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9927323460578918,
+          "bbox_xyxy": [
+            72,
+            77,
+            79,
+            94
+          ]
+        }
+      ]
+    }
+  ]
+}

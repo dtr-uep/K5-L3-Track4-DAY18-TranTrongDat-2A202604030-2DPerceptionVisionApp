@@ -1,0 +1,63 @@
+{
+  "split": "val",
+  "images": 64,
+  "objects": 327,
+  "tp": 224,
+  "fp": 35,
+  "fn": 103,
+  "precision_at_iou50": 0.8648648648648649,
+  "recall_at_iou50": 0.6850152905198776,
+  "f1_at_iou50": 0.7645051194539249,
+  "mean_matched_iou": 0.9069311231441352,
+  "AP50_above_operating_threshold": {
+    "car": 0.614883725134534,
+    "person": 0.678965320137428,
+    "traffic_light": 0.8102869195006647
+  },
+  "mAP50_above_operating_threshold": 0.7013786549242088,
+  "per_class": {
+    "car": {
+      "tp": 90,
+      "fp": 3,
+      "fn": 53
+    },
+    "person": {
+      "tp": 111,
+      "fp": 6,
+      "fn": 50
+    },
+    "traffic_light": {
+      "tp": 23,
+      "fp": 26,
+      "fn": 0
+    }
+  },
+  "confusion_rows_true_cols_predicted": [
+    [
+      90,
+      3,
+      2
+    ],
+    [
+      1,
+      111,
+      21
+    ],
+    [
+      0,
+      0,
+      23
+    ]
+  ],
+  "inference_ms_median": 5.66034999974363,
+  "inference_ms_p95": 7.046259998787718,
+  "ground_mapping_xy_mae_m": 2.1631704141441457,
+  "ground_mapping_matched_objects": 201,
+  "threshold": 0.5,
+  "errors": [],
+  "notes": [
+    "AP is truncated at operating confidence; not COCO mAP50-95.",
+    "Geometry is evaluated only on matched cars/people, using visible box footpoint; positions are approximate.",
+    "Synthetic test only; real-photo transfer is not quantitatively validated."
+  ]
+}

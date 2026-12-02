@@ -1,5 +1,7 @@
 # Lab N18 · App thị giác của riêng bạn
 
+> **Đề tài: Ứng dụng segmentation để tối giản biểu diễn dữ liệu huấn luyện mô hình thị giác, kết hợp PPO cho ô tô tự lái.** Giao diện web chỉ dùng để minh họa và kiểm tra kết quả: chạy `start-app.cmd`, mở **http://127.0.0.1:8765**. Xem [REPORT.md](REPORT.md) để đọc phương pháp, số liệu, hạn chế và hướng dẫn cài đặt/chạy lại. Phần dưới giữ nguyên hướng dẫn bài lab gốc.
+
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 
 Tự chuẩn bị một bộ dữ liệu, train hoặc fine-tune mô hình trên bộ đó, rồi làm app dùng mô hình để đếm, cảnh báo hoặc hỗ trợ một quyết định. Xem [checkpoint](CHECKPOINTS.md), [quy định](RULES.md), [cách nộp](SUBMISSION.md) và [rubric](RUBRIC.md).

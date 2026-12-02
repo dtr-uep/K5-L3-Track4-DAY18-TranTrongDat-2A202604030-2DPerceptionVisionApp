@@ -1,0 +1,423 @@
+{
+  "scene": {
+    "scenario": "street",
+    "seed": 0,
+    "camera": {
+      "width": 320,
+      "height": 192,
+      "height_m": 1.5,
+      "pitch_deg": 5,
+      "fovy_deg": 58
+    },
+    "camera_near_plane_m": 0.1,
+    "road_width": 7.2,
+    "objects": [
+      {
+        "class": "car",
+        "bbox_xyxy": [
+          0,
+          33,
+          55,
+          89
+        ],
+        "source": "frozen_segmenter",
+        "geometry_valid": true,
+        "geometry_source": "ground_plane",
+        "position_ego_m": [
+          31.98,
+          24.474,
+          0.0
+        ],
+        "dimensions_m": [
+          10.155955401914548,
+          4.2,
+          10.340609136494814
+        ],
+        "uncertainty": "unvalidated scale; occlusion and camera error affect placement",
+        "id": "imported_0",
+        "speed": 0.0
+      },
+      {
+        "class": "car",
+        "bbox_xyxy": [
+          103,
+          55,
+          174,
+          110
+        ],
+        "source": "frozen_segmenter",
+        "geometry_valid": true,
+        "geometry_source": "ground_plane",
+        "position_ego_m": [
+          8.848,
+          1.11,
+          0.0
+        ],
+        "dimensions_m": [
+          3.627423955599454,
+          4.2,
+          2.80997630363338
+        ],
+        "uncertainty": "unvalidated scale; occlusion and camera error affect placement",
+        "id": "imported_4",
+        "speed": 0.0
+      },
+      {
+        "class": "car",
+        "bbox_xyxy": [
+          298,
+          66,
+          320,
+          124
+        ],
+        "source": "frozen_segmenter",
+        "geometry_valid": true,
+        "geometry_source": "ground_plane",
+        "position_ego_m": [
+          5.935,
+          -5.199,
+          0.0
+        ],
+        "dimensions_m": [
+          0.7539210194864382,
+          4.2,
+          1.987609960464246
+        ],
+        "uncertainty": "unvalidated scale; occlusion and camera error affect placement",
+        "id": "imported_5",
+        "speed": 0.0
+      },
+      {
+        "class": "traffic_light",
+        "bbox_xyxy": [
+          94,
+          10,
+          108,
+          36
+        ],
+        "source": "frozen_segmenter",
+        "geometry_valid": true,
+        "geometry_source": "assumed_signal_housing_height_0.65m",
+        "position_ego_m": [
+          4.33,
+          1.428,
+          2.895
+        ],
+        "dimensions_m": [
+          0.35,
+          0.5,
+          0.6499999999999999
+        ],
+        "uncertainty": "unvalidated scale; occlusion and camera error affect placement",
+        "id": "imported_8",
+        "speed": 0.0
+      }
+    ],
+    "assumptions": [
+      "Flat road; configured camera calibration; template lanes/buildings.",
+      "One image has no measured velocity or future traffic-light schedule.",
+      "Traffic-light state must be specified separately."
+    ]
+  },
+  "detections": [
+    {
+      "class": "car",
+      "confidence": 0.9999994039535522,
+      "bbox_xyxy": [
+        260,
+        67,
+        320,
+        127
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.9999985694885254,
+      "bbox_xyxy": [
+        105,
+        71,
+        166,
+        115
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.7838932871818542,
+      "bbox_xyxy": [
+        16,
+        78,
+        19,
+        89
+      ]
+    },
+    {
+      "class": "person",
+      "confidence": 0.72454434633255,
+      "bbox_xyxy": [
+        100,
+        93,
+        101,
+        115
+      ]
+    },
+    {
+      "class": "car",
+      "confidence": 0.5324738025665283,
+      "bbox_xyxy": [
+        90,
+        0,
+        110,
+        25
+      ]
+    }
+  ],
+  "source_objects": [
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        0,
+        33,
+        55,
+        89
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        136,
+        46,
+        158,
+        56
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        192,
+        47,
+        223,
+        78
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        223,
+        52,
+        235,
+        62
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        103,
+        55,
+        174,
+        110
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "car",
+      "bbox_xyxy": [
+        298,
+        66,
+        320,
+        124
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "person",
+      "bbox_xyxy": [
+        51,
+        44,
+        56,
+        59
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "person",
+      "bbox_xyxy": [
+        259,
+        56,
+        265,
+        70
+      ],
+      "source": "frozen_segmenter"
+    },
+    {
+      "class": "traffic_light",
+      "bbox_xyxy": [
+        94,
+        10,
+        108,
+        36
+      ],
+      "source": "frozen_segmenter"
+    }
+  ],
+  "segments": [
+    {
+      "label": "person",
+      "score": 0.836073,
+      "pixels": 67
+    },
+    {
+      "label": "car",
+      "score": 0.998968,
+      "pixels": 2487
+    },
+    {
+      "label": "pole",
+      "score": 0.999661,
+      "pixels": 561
+    },
+    {
+      "label": "car",
+      "score": 0.90207,
+      "pixels": 60
+    },
+    {
+      "label": "car",
+      "score": 0.631111,
+      "pixels": 49
+    },
+    {
+      "label": "car",
+      "score": 0.710951,
+      "pixels": 49
+    },
+    {
+      "label": "fence",
+      "score": 0.920717,
+      "pixels": 121
+    },
+    {
+      "label": "car",
+      "score": 0.803452,
+      "pixels": 28
+    },
+    {
+      "label": "sidewalk",
+      "score": 0.992476,
+      "pixels": 914
+    },
+    {
+      "label": "car",
+      "score": 0.961129,
+      "pixels": 106
+    },
+    {
+      "label": "car",
+      "score": 0.765076,
+      "pixels": 68
+    },
+    {
+      "label": "car",
+      "score": 0.988912,
+      "pixels": 92
+    },
+    {
+      "label": "building",
+      "score": 0.999967,
+      "pixels": 12118
+    },
+    {
+      "label": "sky",
+      "score": 0.99983,
+      "pixels": 1665
+    },
+    {
+      "label": "vegetation",
+      "score": 0.999544,
+      "pixels": 2889
+    },
+    {
+      "label": "car",
+      "score": 0.969325,
+      "pixels": 64
+    },
+    {
+      "label": "person",
+      "score": 0.975081,
+      "pixels": 57
+    },
+    {
+      "label": "bus",
+      "score": 0.994985,
+      "pixels": 2428
+    },
+    {
+      "label": "car",
+      "score": 0.924113,
+      "pixels": 984
+    },
+    {
+      "label": "car",
+      "score": 0.989757,
+      "pixels": 286
+    },
+    {
+      "label": "traffic light",
+      "score": 0.999697,
+      "pixels": 280
+    },
+    {
+      "label": "road",
+      "score": 0.999936,
+      "pixels": 35642
+    },
+    {
+      "label": "car",
+      "score": 0.996379,
+      "pixels": 324
+    }
+  ],
+  "detection_input": "mapped_mujoco_semantic_camera",
+  "runtime_ms": {
+    "segmentation": 31754.456700000446,
+    "visual_model": 19.79429999482818
+  },
+  "decision": {
+    "policy": "PPO v2 / progress, speed, stable steering",
+    "acceleration_action": 0.12169831246137619,
+    "steering_action": -0.09902455657720566,
+    "acceleration_mps2": 0.36509493738412857,
+    "steering_degrees": -2.553160122012745,
+    "description": "Coast / hold steering",
+    "supplied_state": {
+      "speed_mps": 3,
+      "red_light": true,
+      "lane_offset_m": 0,
+      "heading_error_rad": 0,
+      "mapped_stop_line_distance_m": 23.0,
+      "previous_requested_actions": [
+        0.0,
+        0.0
+      ],
+      "previous_actual_steering_deg": 0.0
+    },
+    "note": "One policy action using detections from the reconstructed MuJoCo semantic camera; lane and signal state are supplied.",
+    "requested_steering_degrees": -2.553160122012745,
+    "actuation": "First-step slew limits and speed-dependent steering envelope applied; previous controls assumed zero."
+  },
+  "images": {
+    "input": "/docs-assets/demo/image-lab/input.png",
+    "source_semantic": "/docs-assets/demo/image-lab/source_semantic.png",
+    "semantic": "/docs-assets/demo/image-lab/semantic.png",
+    "detections": "/docs-assets/demo/image-lab/detections.png",
+    "mapped": "/docs-assets/demo/image-lab/mapped.png",
+    "overhead": "/docs-assets/demo/image-lab/overhead.png",
+    "original": "/docs-assets/demo/image-lab/original.jpg"
+  },
+  "download_url": "/docs-assets/demo/image-lab/result.json",
+  "source_image_filename": "536233dd9f52dfd7bce6215c9bcdb296.jpg",
+  "source_image_sha256": "e89ec2e2c4326bfe4b0f76cad9a36555314626beb1193b010b6a94bda531e548"
+}

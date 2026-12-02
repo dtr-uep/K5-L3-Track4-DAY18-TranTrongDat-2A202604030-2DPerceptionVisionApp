@@ -1,0 +1,83 @@
+{
+  "stage": "training",
+  "scenario": "highway",
+  "seed": 10097,
+  "policy": "training",
+  "observation": "trained silhouette classifier + camera geometry + ego state + supplied signal schedule",
+  "steps": 4,
+  "reward": 0.5033990310099467,
+  "progress_m": 5.70057716472034,
+  "collision": false,
+  "lane_departures": 1,
+  "red_light_violations": 0,
+  "mean_speed_mps": 10.067491349205376,
+  "min_clearance_m": 27.603632502719957,
+  "mean_action_change": 0.8313964909731917,
+  "inference_ms_p95": 4.593999998905929,
+  "wall_seconds": 0.26092879999850993,
+  "outcome": "lane_departure",
+  "video": "docs/demo/training/training_0098_highway_10097.mp4",
+  "frames": 2,
+  "timeline": [
+    {
+      "step": 2,
+      "time_s": 0.3,
+      "speed_mps": 10.023085491359234,
+      "ego_x": 3.02920204028777,
+      "ego_y": -1.8105106078335513,
+      "heading": -0.07170689861269483,
+      "acceleration_action": -0.2164861410856247,
+      "steering_action": -0.5292031764984131,
+      "reward": 0.27663760601989135,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 0.9999998807907104,
+          "bbox_xyxy": [
+            122,
+            82,
+            140,
+            89
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.8150256276130676,
+          "bbox_xyxy": [
+            149,
+            80,
+            152,
+            84
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "time_s": 0.6,
+      "speed_mps": 10.239478443562984,
+      "ego_x": 5.70057716472034,
+      "ego_y": -3.134869565548869,
+      "heading": -0.5805200663946618,
+      "acceleration_action": 1.0,
+      "steering_action": -0.9073448777198792,
+      "reward": -0.3125116742074342,
+      "red": false,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            0,
+            82,
+            30,
+            91
+          ]
+        }
+      ]
+    }
+  ]
+}

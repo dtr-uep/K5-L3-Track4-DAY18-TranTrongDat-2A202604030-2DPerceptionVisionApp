@@ -1,0 +1,13 @@
+{
+  "algorithm": "PPO",
+  "seed": 42,
+  "timesteps": 4096,
+  "selection": "fixed training budget, no test-based checkpoint selection",
+  "actions": [
+    "normalized acceleration/brake",
+    "normalized steering"
+  ],
+  "training_episode_seeds": "10000 + episode index; alternating scenarios",
+  "record_every_episode": true,
+  "kinematics": "bicycle model; footprint collision checks; MuJoCo rendering/FK"
+}

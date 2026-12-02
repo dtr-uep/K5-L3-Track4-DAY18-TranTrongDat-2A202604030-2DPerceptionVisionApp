@@ -1,0 +1,27 @@
+{
+  "reward_version": "progress_speed_stability_v2",
+  "budget": 16384,
+  "actual_steps": 16384,
+  "seed": 73,
+  "training_seed_base": 110000,
+  "validation_seeds": [
+    150000,
+    150001
+  ],
+  "test_seeds": [
+    220000,
+    220001,
+    220002,
+    220003
+  ],
+  "seconds": 849.3235886000002,
+  "observation_size": 45,
+  "initial_log_std": -1.8,
+  "selection": "validation score only, after at least 4096 training steps; test unopened",
+  "actuation": "acceleration slew limit .3 per step; steering rate .6 rad/s; lateral acceleration envelope 3 m/s2",
+  "horizon_steps": 240,
+  "dt": 0.15,
+  "all_episodes_recorded": true,
+  "original_policy": "models/ppo_driving.zip (unchanged)",
+  "vision_sha256": "91eecec5c4380b439e22def63482e5123cd564f78c18e280507e12e068794887"
+}

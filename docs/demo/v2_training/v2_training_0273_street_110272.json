@@ -1,0 +1,979 @@
+{
+  "stage": "v2_training",
+  "scenario": "street",
+  "seed": 110272,
+  "policy": "v2_training",
+  "observation": "trained silhouette classifier + camera geometry + ego state + supplied signal schedule",
+  "steps": 24,
+  "reward": -50.22764216569642,
+  "progress_m": 11.239817132744761,
+  "collision": false,
+  "lane_departures": 1,
+  "red_light_violations": 0,
+  "mean_speed_mps": 3.137894800193607,
+  "min_clearance_m": 7.375392413447242,
+  "mean_action_change": 0.3315009209265906,
+  "inference_ms_p95": 12.465480001264947,
+  "wall_seconds": 1.9117202000015823,
+  "reward_version": "progress_speed_stability_v2",
+  "lane_error_rms_m": 0.4386459494271109,
+  "heading_rms_rad": 0.0935137734045231,
+  "steering_rms_deg": 3.443807962514051,
+  "steering_rate_rms_deg_s": 26.24532860729268,
+  "unnecessary_idle_fraction": 0.0,
+  "outcome": "lane_departure",
+  "video": "docs/demo/v2_training/v2_training_0273_street_110272.mp4",
+  "frames": 12,
+  "timeline": [
+    {
+      "step": 2,
+      "time_s": 0.3,
+      "speed_mps": 2.2119120216369628,
+      "ego_x": 0.6520112402694835,
+      "ego_y": -1.8043180923732314,
+      "heading": -0.012397573671724234,
+      "acceleration_action": 0.1709156036376953,
+      "steering_action": -0.40935200452804565,
+      "applied_longitudinal": 0.1709156036376953,
+      "applied_steering_deg": -5.4656015217747775,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.13052359758396453,
+      "reward_terms": {
+        "progress": 0.497597988122559,
+        "speed": 0.19905449237420417,
+        "speed_error": -0.10882808405129483,
+        "lane": -8.390664784691362e-06,
+        "heading": -0.0008538879608101661,
+        "steering_magnitude": -0.022749438140571326,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.004889082095337761,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            149,
+            81,
+            172,
+            99
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.773105263710022,
+          "bbox_xyxy": [
+            158,
+            79,
+            162,
+            83
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.7821974754333496,
+          "bbox_xyxy": [
+            166,
+            80,
+            172,
+            88
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9920313358306885,
+          "bbox_xyxy": [
+            179,
+            80,
+            185,
+            93
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.906974196434021,
+          "bbox_xyxy": [
+            144,
+            81,
+            148,
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "time_s": 0.6,
+      "speed_mps": 2.525847273170948,
+      "ego_x": 1.390395355065131,
+      "ego_y": -1.8244954473190278,
+      "heading": -0.03138440614297536,
+      "acceleration_action": 0.2827852666378021,
+      "steering_action": -0.13200344145298004,
+      "applied_longitudinal": 0.2827852666378021,
+      "applied_steering_deg": -3.4034580344061074,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.6341698511518108,
+      "reward_terms": {
+        "progress": 0.5675457896385377,
+        "speed": 0.22713016611737652,
+        "speed_error": -0.08570004401945888,
+        "lane": -0.00027001212271166876,
+        "heading": -0.005472116383040164,
+        "steering_magnitude": -0.008821359956186605,
+        "steering_change": -0.01975574175979726,
+        "action_change": -0.0004868303629088633,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            145,
+            81,
+            169,
+            99
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.6723505258560181,
+          "bbox_xyxy": [
+            155,
+            79,
+            160,
+            83
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.7716081142425537,
+          "bbox_xyxy": [
+            142,
+            80,
+            145,
+            89
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9481027126312256,
+          "bbox_xyxy": [
+            164,
+            80,
+            168,
+            89
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9900289177894592,
+          "bbox_xyxy": [
+            179,
+            80,
+            185,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "time_s": 0.9,
+      "speed_mps": 2.7782203158736225,
+      "ego_x": 2.204384669767278,
+      "ego_y": -1.8502043207116814,
+      "heading": -0.03605545724411057,
+      "acceleration_action": 0.28240469098091125,
+      "steering_action": -0.4880761504173279,
+      "applied_longitudinal": 0.28240469098091125,
+      "applied_steering_deg": -3.4034580344061074,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.34402712346922254,
+      "reward_terms": {
+        "progress": 0.6233167552468949,
+        "speed": 0.24948885178577312,
+        "speed_error": -0.06910826950715387,
+        "lane": -0.0011342132181546105,
+        "heading": -0.007222199983788253,
+        "steering_magnitude": -0.008821359956186605,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.01369244089816215,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            144,
+            81,
+            167,
+            99
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.6665329933166504,
+          "bbox_xyxy": [
+            156,
+            79,
+            161,
+            83
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.993671178817749,
+          "bbox_xyxy": [
+            181,
+            79,
+            187,
+            94
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.8803227543830872,
+          "bbox_xyxy": [
+            141,
+            80,
+            145,
+            89
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.7016441822052002,
+          "bbox_xyxy": [
+            163,
+            80,
+            167,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "time_s": 1.2,
+      "speed_mps": 2.8894666486978524,
+      "ego_x": 3.0512273503210174,
+      "ego_y": -1.889398398299579,
+      "heading": -0.05426423470706829,
+      "acceleration_action": 0.397494912147522,
+      "steering_action": -0.31045132875442505,
+      "applied_longitudinal": 0.28240469098091125,
+      "applied_steering_deg": -5.832632729161108,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.3598088328019955,
+      "reward_terms": {
+        "progress": 0.645027469637437,
+        "speed": 0.25839132498650863,
+        "speed_error": -0.06236091437742144,
+        "lane": -0.0035964331283385737,
+        "heading": -0.016358928713021085,
+        "steering_magnitude": -0.025907410402961822,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.006586275200207239,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            141,
+            81,
+            163,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9114709496498108,
+          "bbox_xyxy": [
+            155,
+            79,
+            164,
+            89
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9318159818649292,
+          "bbox_xyxy": [
+            139,
+            80,
+            143,
+            90
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9929426908493042,
+          "bbox_xyxy": [
+            182,
+            80,
+            188,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "time_s": 1.4999999999999998,
+      "speed_mps": 3.0612392769753924,
+      "ego_x": 3.9520958381309725,
+      "ego_y": -1.948501056489475,
+      "heading": -0.0643751408546658,
+      "acceleration_action": 0.23060768842697144,
+      "steering_action": 0.03024047613143921,
+      "applied_longitudinal": 0.23060768842697144,
+      "applied_steering_deg": 0.7796932437589064,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.43973798486917415,
+      "reward_terms": {
+        "progress": 0.6766543022726936,
+        "speed": 0.27122352352273743,
+        "speed_error": -0.05262310397600059,
+        "lane": -0.009923653700320594,
+        "heading": -0.023023104222544784,
+        "steering_magnitude": -0.0004629587383071732,
+        "steering_change": -0.3809691613450688,
+        "action_change": -0.00113785894401498,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            138,
+            81,
+            161,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9654041528701782,
+          "bbox_xyxy": [
+            155,
+            79,
+            163,
+            90
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9959033131599426,
+          "bbox_xyxy": [
+            184,
+            79,
+            191,
+            96
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9155431389808655,
+          "bbox_xyxy": [
+            137,
+            80,
+            141,
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "time_s": 1.7999999999999996,
+      "speed_mps": 3.1202856609225265,
+      "ego_x": 4.880547775992928,
+      "ego_y": -2.0156762878885024,
+      "heading": -0.07702889144441372,
+      "acceleration_action": 0.07697701454162598,
+      "steering_action": -0.12370270490646362,
+      "applied_longitudinal": 0.07697701454162598,
+      "applied_steering_deg": -3.189439307471682,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.7288661121358018,
+      "reward_terms": {
+        "progress": 0.6781522968317203,
+        "speed": 0.272067669686226,
+        "speed_error": -0.04946656395146848,
+        "lane": -0.020932317520813867,
+        "heading": -0.03296361176197374,
+        "steering_magnitude": -0.007746819345595158,
+        "steering_change": -0.0700514408324004,
+        "action_change": -0.00019310096989292314,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            136,
+            81,
+            158,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9794192314147949,
+          "bbox_xyxy": [
+            151,
+            79,
+            162,
+            95
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9993777275085449,
+          "bbox_xyxy": [
+            186,
+            79,
+            193,
+            97
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9559903740882874,
+          "bbox_xyxy": [
+            135,
+            80,
+            140,
+            89
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.8406104445457458,
+          "bbox_xyxy": [
+            153,
+            66,
+            155,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "time_s": 2.0999999999999996,
+      "speed_mps": 3.1339946269989003,
+      "ego_x": 5.8039526895809574,
+      "ego_y": -2.08504224952898,
+      "heading": -0.07861561882614905,
+      "acceleration_action": 0.23461318016052246,
+      "steering_action": -0.0942194014787674,
+      "applied_longitudinal": 0.210154789686203,
+      "applied_steering_deg": -2.4292683238419177,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.4830699554689711,
+      "reward_terms": {
+        "progress": 0.6665187583985892,
+        "speed": 0.26743350289596746,
+        "speed_error": -0.04874766472896562,
+        "lane": -0.036562087807443626,
+        "heading": -0.03433564179676868,
+        "steering_magnitude": -0.004494130905102434,
+        "steering_change": -0.28261817383253035,
+        "action_change": -0.00412460675477484,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            135,
+            81,
+            157,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9993162155151367,
+          "bbox_xyxy": [
+            157,
+            78,
+            164,
+            96
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.999538779258728,
+          "bbox_xyxy": [
+            191,
+            79,
+            198,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.5343823432922363,
+          "bbox_xyxy": [
+            135,
+            80,
+            139,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "time_s": 2.3999999999999995,
+      "speed_mps": 3.396889659166335,
+      "ego_x": 6.808751547763443,
+      "ego_y": -2.1820690094111197,
+      "heading": -0.0983171847859077,
+      "acceleration_action": 0.023186132311820984,
+      "steering_action": -0.04878911375999451,
+      "applied_longitudinal": 0.14210559129714967,
+      "applied_steering_deg": -1.2579346370841014,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.5845707160192823,
+      "reward_terms": {
+        "progress": 0.6917119666499301,
+        "speed": 0.2780274486222056,
+        "speed_error": -0.03597947870842961,
+        "lane": -0.06568952757857742,
+        "heading": -0.05370149346792401,
+        "steering_magnitude": -0.0012050661708771283,
+        "steering_change": -0.18373323060559824,
+        "action_change": -0.004859902721446929,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            130,
+            81,
+            152,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9996106028556824,
+          "bbox_xyxy": [
+            156,
+            78,
+            163,
+            97
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9998555183410645,
+          "bbox_xyxy": [
+            193,
+            79,
+            200,
+            99
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.6997603178024292,
+          "bbox_xyxy": [
+            144,
+            80,
+            148,
+            83
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.8401814103126526,
+          "bbox_xyxy": [
+            149,
+            65,
+            151,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "time_s": 2.6999999999999993,
+      "speed_mps": 3.570212624371051,
+      "ego_x": 7.853900577727127,
+      "ego_y": -2.304466377158816,
+      "heading": -0.11690692418241265,
+      "acceleration_action": 0.27810561656951904,
+      "steering_action": 0.20140650868415833,
+      "applied_longitudinal": 0.27810561656951904,
+      "applied_steering_deg": -0.1929232522582818,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.2971057630312994,
+      "reward_terms": {
+        "progress": 0.6771797554524441,
+        "speed": 0.2727335362871916,
+        "speed_error": -0.02862008715311084,
+        "lane": -0.11451884655768328,
+        "heading": -0.07592904956551322,
+        "steering_magnitude": -2.8344179715153995e-05,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.004911201252313924,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            125,
+            81,
+            147,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9977686405181885,
+          "bbox_xyxy": [
+            153,
+            78,
+            163,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9963059425354004,
+          "bbox_xyxy": [
+            194,
+            79,
+            200,
+            100
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.5052958130836487,
+          "bbox_xyxy": [
+            129,
+            80,
+            133,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "time_s": 2.999999999999999,
+      "speed_mps": 3.703740298151969,
+      "ego_x": 8.943044268228194,
+      "ego_y": -2.431711014193067,
+      "heading": -0.1221161611423141,
+      "acceleration_action": 0.21557879447937012,
+      "steering_action": -0.1563602089881897,
+      "applied_longitudinal": 0.21557879447937012,
+      "applied_steering_deg": -3.277507433658104,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.17564925244589316,
+      "reward_terms": {
+        "progress": 0.6417260111901438,
+        "speed": 0.2586162986502061,
+        "speed_error": -0.023524049004892047,
+        "lane": -0.17957646245377504,
+        "heading": -0.0828464267340868,
+        "steering_magnitude": -0.008180542676272773,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.001765576525430196,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 0.9999998807907104,
+          "bbox_xyxy": [
+            123,
+            81,
+            145,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9999631643295288,
+          "bbox_xyxy": [
+            159,
+            78,
+            165,
+            99
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.5047248601913452,
+          "bbox_xyxy": [
+            128,
+            80,
+            132,
+            83
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.6159169673919678,
+          "bbox_xyxy": [
+            201,
+            84,
+            203,
+            92
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.7548000812530518,
+          "bbox_xyxy": [
+            143,
+            64,
+            146,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "time_s": 3.299999999999999,
+      "speed_mps": 3.8836897881329056,
+      "ego_x": 10.07586073438038,
+      "ego_y": -2.5942615862384972,
+      "heading": -0.1449608281599412,
+      "acceleration_action": 0.3064291775226593,
+      "steering_action": -0.051204003393650055,
+      "applied_longitudinal": 0.3064291775226593,
+      "applied_steering_deg": -1.3201979798833616,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": 0.16462965535179017,
+      "reward_terms": {
+        "progress": 0.5796265065926859,
+        "speed": 0.23430812817482985,
+        "speed_error": -0.0174460788476626,
+        "lane": -0.28388316031834215,
+        "heading": -0.11674245389342225,
+        "steering_magnitude": -0.001327311544040569,
+        "steering_change": -0.18828778362675572,
+        "action_change": -0.001618191185502245,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": 0.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            117,
+            81,
+            139,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9999222755432129,
+          "bbox_xyxy": [
+            156,
+            78,
+            165,
+            101
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9430971741676331,
+          "bbox_xyxy": [
+            149,
+            79,
+            153,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "time_s": 3.5999999999999988,
+      "speed_mps": 3.9872069145739073,
+      "ego_x": 11.239817132744761,
+      "ego_y": -2.7945679588086074,
+      "heading": -0.1724002604216769,
+      "acceleration_action": 0.22360888123512268,
+      "steering_action": 0.10308700054883957,
+      "applied_longitudinal": 0.22360888123512268,
+      "applied_steering_deg": -1.0366892199606081,
+      "steering_envelope_deg": 25.783100780887047,
+      "desired_speed_mps": 5.0,
+      "reward": -60.39389015228881,
+      "reward_terms": {
+        "progress": 0.4728249174818962,
+        "speed": 0.1919758464073935,
+        "speed_error": -0.014360497674416666,
+        "lane": -0.4451244411099239,
+        "heading": -0.1651213877414556,
+        "steering_magnitude": -0.00081844953996349,
+        "steering_change": -0.3887999999999999,
+        "action_change": -0.004466140112340346,
+        "idle": 0.0,
+        "time": -0.04,
+        "collision": 0.0,
+        "departure": -60.0,
+        "red_light": 0.0,
+        "completion": 0.0
+      },
+      "red": true,
+      "collision": false,
+      "detections": [
+        {
+          "class": "car",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            109,
+            81,
+            132,
+            98
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.9999682903289795,
+          "bbox_xyxy": [
+            154,
+            77,
+            164,
+            103
+          ]
+        },
+        {
+          "class": "person",
+          "confidence": 0.7537811994552612,
+          "bbox_xyxy": [
+            145,
+            79,
+            148,
+            88
+          ]
+        },
+        {
+          "class": "traffic_light",
+          "confidence": 0.8372164964675903,
+          "bbox_xyxy": [
+            133,
+            63,
+            135,
+            67
+          ]
+        }
+      ]
+    }
+  ]
+}
